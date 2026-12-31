@@ -20,7 +20,7 @@ entries:
     clk (noflash)
 
 #
-#       The CDP1802 is in chf_machine.c : its jump tables are read for every instruction, so they are in internal RAM.
+#       The F8 is in chf_machine.c : its jump tables are read for every instruction, so they are in internal RAM.
 #
 [mapping:channelf_cpu]
 archive: libcomponents.a

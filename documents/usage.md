@@ -5,18 +5,18 @@ It is a Fairchild Channel F : an F8 at 1.79MHz, 128 x 64 pixels in four colours 
 ## Playing
 
 1. Put a cartridge in, with F7, or leave it empty for Hockey and Tennis, which are built in.
-2. `G?` asks which game : press **1 to 4**, the buttons on the console. Some ask for more, as `S?`, with the same buttons. **4 is START.**
+2. `G?` asks which game : press **1 to 4**, the buttons on the console. Then most say `S?`, and **4 starts**.
 3. Play with the **right** controller, if there is one player.
 4. To choose another, press the console's RESET button, which is **Delete** or **Backspace**.
 
-| The console's buttons | At `G?` or `S?` | While playing |
+| The console's buttons | At `G?` | At `S?` |
 | --- | --- | --- |
-| 1, TIME | Game 1, or 2 minutes, then others | |
-| 2, MODE | Game 2, or the speed | |
-| 3, HOLD | Game 3 | Stop, and go on |
-| 4, START | Game 4, or start | |
+| 1, TIME | Game 1 | It asks `T?` : how long, with 1 to 4 |
+| 2, MODE | Game 2 | It asks `M?` : which way of playing, with 1 to 4 |
+| 3, HOLD | Game 3 | In a game, it stops it, and says `S?` |
+| 4, START | Game 4 | Start, or go on |
 
-With nothing in, 1 is Hockey and 2 is Tennis. Then 1 chooses the time and 2 the speed, and 4 starts.
+With nothing in, 1 is Hockey and 2 is Tennis.
 
 ## The controllers
 
