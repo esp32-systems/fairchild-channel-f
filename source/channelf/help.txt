@@ -1,0 +1,18 @@
+Options :
+  -console <name>  f, ii (System II) or european
+  -start <path>    a cartridge on the storage
+  -cart <file>     the same, from the PC (-load does it too)
+  -load <f>@<addr> a binary file, put in memory at that address (hex)
+  -speed <n>       run at n times the speed, 0.25 to 16 ; 0 is flat out
+  -mute            no sound
+  -hold <k>@<a>-<b> hold a switch from a to b milliseconds : LU, RF, B1 ...
+  -frames <n>      run for n frames, then close
+  -screenshot <f>  save the display (a PPM file) when it closes
+  -dump <f>        save the 64K that the CPU sees, and the picture's 8K
+  -samples <f>     save the sound : 16 bit samples, two channels, 48000Hz
+
+Print Screen or F10 is the menu, F7 the cartridges, and Scroll Lock the debugger.
+1 to 4 are the console's buttons, Delete or Backspace its RESET, and Ctrl-Escape
+turns it off and on. The right controller is the arrows, Z X to twist, C to pull
+up and Space to push down, or I J K L, U O, P and ;. The left is W A S D, Q E, R
+and F.
