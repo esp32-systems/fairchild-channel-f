@@ -24,4 +24,4 @@ It was run with Wine. Maze, Alien Invasion and the chess cartridge, being played
 
 ## On the board
 
-Not yet.
+All three consoles at full speed, with every field drawn : 60.6 a second, and 50.0 on the European one. It takes about 6% of core 0. Alien Invasion and Video Whizball were seen there.
