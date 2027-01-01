@@ -4,7 +4,7 @@ It is a Fairchild Channel F : an F8 at 1.79MHz, 128 x 64 pixels in four colours 
 
 ## Playing
 
-1. Put a cartridge in, with "Cartridge" in the menu (Print Screen), or leave it empty for Hockey and Tennis, which are built in.
+1. Put a cartridge in, with "Cartridge" in the menu (Ctrl-F11), or leave it empty for Hockey and Tennis, which are built in.
 2. `G?` asks which game : press **1 to 4**, the buttons on the console. Then most say `S?`, and **4 starts**.
 3. Play with the **right** controller, if there is one player.
 4. To choose another, press the console's RESET button, which is **Delete** or **Backspace**.
@@ -67,7 +67,7 @@ It looks in `/software/fairchild-channel-f` first. The last one chosen here is i
 
 | | |
 | --- | --- |
-| Print Screen | The menu |
+| Ctrl-F11 | The menu |
 | Delete, Backspace | The console's RESET button |
 | Scroll Lock | The debugger |
 | Ctrl-F12 | Turbo : as fast as it will go, and back to normal |
@@ -99,7 +99,7 @@ It shows the F8's registers, the program and memory. `IO` is what was last writt
 
 ## Controlling it from the PC
 
-`source/scripts/control.py` controls the emulator from a PC while it runs : the board, over its USB-C cable, or with `-r` the PC version, if that was started with `-control`. It copies files, starts cartridges, presses keys, takes pictures, reads and changes memory, and measures the speed. [control.md](control.md) has all its commands, as `-h` does.
+`source/scripts/control.py` controls the emulator from a PC while it runs : the board, over its USB-C cable, or with `-r` the PC version, if that was started with `-control`. In the Windows and Linux downloads it is beside the emulator, as `control.py`, and needs Python 3. It copies files, starts cartridges, presses keys, takes pictures, reads and changes memory, and measures the speed. [control.md](control.md) has all its commands, as `-h` does.
 
 ```
 control.py shot   save the display, as shot.png
