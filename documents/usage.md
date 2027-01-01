@@ -60,7 +60,7 @@ It needs a C compiler, CMake and SDL3. `build/channelf --help` lists the options
 
 F7 lists them. RETURN starts one. A letter goes to the next name that starts with it. ESC closes the list. They are plain copies of the ROM, `.bin`, `.rom` or `.chf`. A file in red isn't one, and it says why.
 
-It looks in `/fairchild-channel-f` first. The last one chosen here is in again the next time, until "Take it out".
+It looks in `/software/fairchild-channel-f` first. The last one chosen here is in again the next time, until "Take it out".
 
 ## The emulator's own keys
 
@@ -74,7 +74,7 @@ It looks in `/fairchild-channel-f` first. The last one chosen here is in again t
 
 ## The menu
 
-Arrow keys move and change, and RETURN chooses. The console stops while it is open. What you choose is kept in `channelf.cfg`, which is in `/fairchild-channel-f` on the board.
+Arrow keys move and change, and RETURN chooses. The console stops while it is open. What you choose is kept in `channelf.cfg`, which is in `/software/fairchild-channel-f` on the board.
 
 - **Console** : it turns off and on when this changes. The System II and the European one need `sl90025.rom`.
 - **Speed** : of everything. It isn't kept.

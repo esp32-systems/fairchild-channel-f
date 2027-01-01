@@ -24,7 +24,7 @@ ROMS = "fairchild-channel-f"
 HAS = "try sound network profile regs load"
 REGISTERS = ["A","W","IS","PC0","PC1","DC0","DC1"]
 FLAGS = ("W","---IOZC+")
-START_DIRECTORY = "/fairchild-channel-f"
+START_DIRECTORY = "/software/fairchild-channel-f"
 LOAD_AT = None
 
 def Cartridge(link):
