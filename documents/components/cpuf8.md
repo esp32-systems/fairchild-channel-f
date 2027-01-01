@@ -1,6 +1,6 @@
 # F8
 
-`source/components/cpuf8`
+`source/shared/parts/f8`
 
 A Fairchild F8 (3850, and the program counters of the 3853 and 3851), with a disassembler and a debugger.
 
@@ -26,7 +26,7 @@ Then `CPUReset()`, `CPUExecute(clocks)`, `CPUSetINT(on)`, `CPUWait(clocks)` if t
 - **S in W is 1 for a positive number**, as the chip has it.
 - **No interrupt is taken** after `ei`, `pi`, `pk`, `pop`, `jmp`, `out`, `outs` 4-15 or `lr w,j`.
 - **An instruction is fetched as it begins**, and not as the last one ends. It takes the same time.
-- There is no test program for an F8 to be had. `make -C source/components/cpuf8/test` compares its arithmetic with another way of working it out, for every pair of bytes, and its times with the manual's : 141,557 checks.
+- There is no test program for an F8 to be had. `make -C source/shared/parts/f8/test` compares its arithmetic with another way of working it out, for every pair of bytes, and its times with the manual's : 141,557 checks.
 
 ## The debugger
 

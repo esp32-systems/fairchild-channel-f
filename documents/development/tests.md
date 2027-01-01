@@ -14,4 +14,4 @@
 
 `python3 source/tests/mame/compare.py <cartridge, directory or none>` compares the memory of the picture with MAME's. It needs MAME, and the real ROMs.
 
-`make -C source/components/cpuf8/test` : the F8, 141,557 checks.
+`make -C source/shared/parts/f8/test` : the F8, 141,557 checks.
