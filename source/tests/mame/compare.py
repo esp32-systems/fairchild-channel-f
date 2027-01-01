@@ -34,9 +34,14 @@ MAP = numpy.array([ [ 0,1,1,1 ],[ 7,4,2,3 ],[ 5,4,2,3 ],[ 6,4,2,3 ] ])
 LUA = """local held = {{ {0} }}
 emu.register_periodic(function()
     local now = manager.machine.time:as_double() * 1000
+    local down = {{}}
+    for _,h in ipairs(held) do                                                  -- (One can be held more than once.)
+        local k = h[1] .. h[2]
+        down[k] = down[k] or (now >= h[3] and now < h[4])
+    end
     for _,h in ipairs(held) do
         for _,f in pairs(manager.machine.ioport.ports[h[1]].fields) do
-            if f.mask == h[2] then f:set_value((now >= h[3] and now < h[4]) and 1 or 0) end
+            if f.mask == h[2] then f:set_value(down[h[1] .. h[2]] and 1 or 0) end
         end
     end
 end)
