@@ -4,7 +4,7 @@ It is a Fairchild Channel F : an F8 at 1.79MHz, 128 x 64 pixels in four colours 
 
 ## Playing
 
-1. Put a cartridge in, with F7, or leave it empty for Hockey and Tennis, which are built in.
+1. Put a cartridge in, with "Cartridge" in the menu (Print Screen), or leave it empty for Hockey and Tennis, which are built in.
 2. `G?` asks which game : press **1 to 4**, the buttons on the console. Then most say `S?`, and **4 starts**.
 3. Play with the **right** controller, if there is one player.
 4. To choose another, press the console's RESET button, which is **Delete** or **Backspace**.
@@ -58,7 +58,7 @@ It needs a C compiler, CMake and SDL3. `build/channelf --help` lists the options
 
 ## Cartridges
 
-F7 lists them. RETURN starts one. A letter goes to the next name that starts with it. ESC closes the list. They are plain copies of the ROM, `.bin`, `.rom` or `.chf`. A file in red isn't one, and it says why.
+"Cartridge", in the menu, lists them. RETURN starts one. A letter goes to the next name that starts with it. ESC closes the list. They are plain copies of the ROM, `.bin`, `.rom` or `.chf`. A file in red isn't one, and it says why.
 
 It looks in `/software/fairchild-channel-f` first. The last one chosen here is in again the next time, until "Take it out".
 
@@ -66,10 +66,10 @@ It looks in `/software/fairchild-channel-f` first. The last one chosen here is i
 
 | | |
 | --- | --- |
-| Print Screen, F10 | The menu |
-| F7 | The cartridges |
+| Print Screen | The menu |
 | Delete, Backspace | The console's RESET button |
 | Scroll Lock | The debugger |
+| Ctrl-F12 | Turbo : as fast as it will go, and back to normal |
 | Ctrl-Escape | Restart, as if it was turned off and on |
 
 ## The menu

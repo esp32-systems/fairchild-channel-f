@@ -57,4 +57,4 @@ There is nothing to install: the emulator runs from its own folder.
 
 ### Starting a game
 
-Press F7, and choose a cartridge's file. `usage.md` has the keys.
+Press Print Screen, and choose a cartridge's file with "Cartridge". `usage.md` has the keys.

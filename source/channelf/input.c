@@ -10,6 +10,7 @@
 // *******************************************************************************************
 //
 //      Ctrl-Esc                Turn it off and on
+//      Ctrl-F12                Turbo, on or off
 //      Delete or Backspace     The console's RESET button
 //
 //      A gamepad is a controller : the stick or the pad is its eight ways, the bottom button pushes it down, the top one pulls it up, and the left
@@ -29,7 +30,7 @@
 #define GAMEPADS        (2)
 #define DEAD            (64)                                                        // A stick this near its middle is there
 
-static volatile bool resetWanted = false,clearWanted = false;
+static volatile bool turboWanted = false,resetWanted = false,clearWanted = false;
 static const char *problem = "";
 
 static void _KeyChanged(uint8_t code,uint8_t modifiers,bool isDown) {               // (This is in the keyboard's task.)
@@ -41,6 +42,7 @@ static void _KeyChanged(uint8_t code,uint8_t modifiers,bool isDown) {           
     #endif
     if (code == KEY_DELETE || code == KEY_BACKSPACE) clearWanted = true;
     if (code == KEY_ESC && (modifiers & CTRL)) resetWanted = true;
+    if (code == KEY_F12 && (modifiers & CTRL)) turboWanted = true;
 }
 
 void INPInitialise(void) { KBDSetKeyHandler(_KeyChanged); }
@@ -74,5 +76,6 @@ void INPUpdate(void) {
     }
     CONSetGamepad(PAD_CONSOLE,buttons);
     if (clearWanted) { clearWanted = false;MCHPressReset(); }
+    if (turboWanted) { turboWanted = false;MCHSetSpeed(MCHGetSpeed() == 0 ? MCH_NORMAL : 0); }
     if (resetWanted) { resetWanted = false;INPRestart(); }
 }
